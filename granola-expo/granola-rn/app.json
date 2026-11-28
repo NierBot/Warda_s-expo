@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Warda's Crunshy Granola",
+    "slug": "granola",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F1E8DA",
+    "plugins": ["expo-sqlite"],
+    "android": {
+      "package": "com.nierbot.granola",
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#E1D4C2" },
+      "softwareKeyboardLayoutMode": "resize"
+    }
+  }
+}
